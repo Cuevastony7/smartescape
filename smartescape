@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Escape Path Lighting System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #111;
+            color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #222;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #00ffcc;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .highlight {
+            color: #00ffcc;
+            font-weight: bold;
+        }
+
+        .arrow-path {
+            display: flex;
+            justify-content: center;
+            margin: 30px 0;
+        }
+
+        .arrow {
+            font-size: 2rem;
+            color: #00ffcc;
+            margin: 0 10px;
+            animation: blink 1s infinite alternate;
+        }
+
+        @keyframes blink {
+            from { opacity: 0.3; }
+            to { opacity: 1; }
+        }
+
+        footer {
+            background: #222;
+            text-align: center;
+            padding: 10px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Smart Escape Path Lighting System</h1>
+    <p>Guiding you safely when visibility is at its worst</p>
+</header>
+
+<section>
+    <h2>Overview</h2>
+    <p>
+        The <span class="highlight">Smart Escape Path Lighting System</span> is an advanced emergency guidance solution designed to help individuals safely exit buildings during fire or smoke-related emergencies.
+    </p>
+</section>
+
+<section>
+    <h2>How It Works</h2>
+    <p>
+        This system uses <span class="highlight">low-level illuminated arrows</span> installed along the floor to guide occupants toward the safest exit route. Unlike traditional exit signs, these arrows remain visible even under heavy smoke conditions.
+    </p>
+    <p>
+        The system dynamically adjusts directions based on real-time conditions, helping users avoid hazardous areas and navigate efficiently.
+    </p>
+</section>
+
+<section>
+    <h2>Key Features</h2>
+    <ul>
+        <li>Floor-level LED arrows visible under dense smoke</li>
+        <li>Smart routing to safest available exit</li>
+        <li>Smoke and heat detection integration</li>
+        <li>Energy-efficient and always-on emergency backup</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Visual Path Example</h2>
+    <div class="arrow-path">
+        <div class="arrow">➜</div>
+        <div class="arrow">➜</div>
+        <div class="arrow">➜</div>
+        <div class="arrow">➜</div>
+    </div>
+    <p style="text-align:center;">Follow the illuminated arrows to safety</p>
+</section>
+
+<section>
+    <h2>Why It Matters</h2>
+    <p>
+        In emergency situations, smoke rises and obscures visibility at eye level. By placing guidance lighting near the ground, this system ensures that escape routes remain visible when they are needed most.
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Smart Escape Path Lighting System</p>
+</footer>
+
+</body>
+</html>
